@@ -1,0 +1,16 @@
+{
+  "updated_at": "Not yet generated",
+  "positive": [],
+  "negative": [],
+  "momentum": {
+    "5": [],
+    "10": [],
+    "15": []
+  },
+  "top_two_day_gainers": [],
+  "global_impact": [],
+  "events": [],
+  "market_mood": "Awaiting first run",
+  "methodology": "Run market_data.py to generate the first dataset. Intraday watchlist field is populated only when mapped positive company news and positive recent daily price return coincide; live opening-range, VWAP and volume confirmation remain necessary.",
+  "intraday_watchlist": []
+}
