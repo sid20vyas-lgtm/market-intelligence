@@ -1,16 +1,295 @@
 {
-  "updated_at": "Not yet generated",
-  "positive": [],
-  "negative": [],
+  "updated_at": "2026-12-01 22:43:06 IST",
+  "positive": [
+    {
+      "symbol": "ICICIBANK",
+      "company": "ICICI Bank",
+      "score": 63,
+      "impact": "Potential positive",
+      "headline": "ICICI Bank Q4 results: Net profit jumps over 8% YoY to ₹13,701 crore; NII rises 1.9%; ₹12/share dividend declared - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOWk5N2w3dV90WWtkZEIycTNWV2I3aVlVaWhUT2x0S0F6QXJxWGRhZXlTRjZSTkhxVmRVSHFZd2NLdjFKVFkzVU5WaE9qUjcwWWNURDc1dGJjcHJvUE96OHJ2c2RqLWpGU1VpSWRDTjBMZ29FWVU3S1k2TFVRZnpSU2ZkSndnMEdXb0xtdlZmdXp0UThuR2JUN1luTkxDXzVYRnBvcHdMVllBSk5OMEQ2TnZFSXpiQ01fNjZ3QW9jQXU0Q2JtT1ZFUl9UQjloYjZ6YWpMWnlaTkNmYWhaSzlNMHVDVWlFQzc3U3JWVVJDMHUyN2l5UWQ4VGxsemU?oc=5"
+    },
+    {
+      "symbol": "RELIANCE",
+      "company": "Reliance Industries",
+      "score": 54,
+      "impact": "Potential positive",
+      "headline": "Reliance Industries Share Price Dips After Rally Despite Record Q2 FY27 Profit Of ₹29,550 Crore - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0td29rOWdrNHNGdElNVnlwdEYwZmtfN3AxVFcyaEE2R09fWTIyek1Wdkk1ZWRRblVianktemtfYmZTT0l4N3FKbUpHMDJRSENRYm0weUlBQmlHeDg0UC16U1lMMDYtT3hqc1lYN25Id3ZkV1IwVG5TQUVsY2VsZw?oc=5"
+    },
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services",
+      "score": 54,
+      "impact": "Potential positive",
+      "headline": "TCS shares rise as AI revenue offsets sluggish growth, lifts Indian IT stocks - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2RTZlNtdFVzVjZwQ2xTTVg0LXpxNmpRNnc5M0pnY1NxaUVGY1h5dUFveWoxNHFiTHhYT0NuTkJjWC1Hdm5qbG9iaFBuWW9QbGtVTk1Hc3N5TmphZVE2bjREajNnVUJLRFpIOXQ4WUNOVVJaeEJab291ODVjOTBzZU9ZUjBXeENKdzB0TmxOajhoTzBZ?oc=5"
+    },
+    {
+      "symbol": "INFY",
+      "company": "Infosys",
+      "score": 54,
+      "impact": "Potential positive",
+      "headline": "Accenture shares surge 20%; Infy, Wipro ADRs rise on strong AI-led growth - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa0VzUk5aZEZoRW5NMFAzRWRra2VFUUpVa2xFaHhZWHQtWTl4N3U3ZHNDcFBLeWlIaF9Kc21qeG02Q29DdWVWRFVqcGtXcE5lYW1UcjU0cTZ5THdKUU9pd212UHdUdnl1c3FkOEE0elFIckoyTjNNd3lpaVRhNE9XdzQ4QTBZVGYtWUlDRzdrZTF2UFhmQy1DZDVrOEl0MXcwZnZyWDhqaDlQcmpyeVg4YUNOUFRwUXppMjVrWTV2RnlYR2IzZ3JCa09RVURESDRhNHlfREJtcFpWd3F4anFvUTBwRTB4dklaRlFSM9IB8gFBVV95cUxQdW5adTVRcDBUVl9aQ052M3hWNXdRcThtN192enlBaDQzd2VQVzEzanoxSy1YQmhoR3k3a2o2eUw4M0V3WGlFdmFJUzF4VUZWRDdtZHZ5SWZnNENFVTg0dUNwd1FUaGY4UEtrajhNd3R0SlFWcE1ybnduQmZ0UmJueVdIZ1FVSkVoSE5MMjZtX25WREpNeGR4R25kQ2RoSVBpY1J2TDFYcGRoY2l2ZjgzTmlzWnZtbjJ2aHVmbkxPSGJKTF8zVmc2WVNBOXJadkl5SkxZbDJDakRRcjF3aGdBRHp6NDBZSGVxX3RNVzdBTkRwdw?oc=5"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "company": "Bharti Airtel",
+      "score": 54,
+      "impact": "Potential positive",
+      "headline": "Airtel Q1 Profit Jumps 37% to ₹8,167 Cr; Revenue Up 18% - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUVRLS0V0RlVuMkp2UERlNGNEV2VQdnRjVGZtY2xHYVltUjV4NjFVbldBYXFpUDRNOWtQZjhoeFJvdUFZb2szYUV0QXJYS2h0YWd4VnBubFczMmF4WUVuajZULUZEWnlrY1FCejFBT2xEaWF3OFZDTEVwLVRhaHNTQV9ERVhmQQ?oc=5"
+    }
+  ],
+  "negative": [
+    {
+      "symbol": "RELIANCE",
+      "company": "Reliance Industries",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "Indian billionaire Mukesh Ambani's family buys 426,000 Reliance shares as stock jumps 14% - Billionaires.Africa",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGZROEZfQ0NiaDlEUnZZNTdybEZGZHpuLTBHUzVySlo1Zmc5cGxZVE1yYkVlRnZZckd6bEowdUUtX1BLTFBnYVBOY2FPckdtNWgwUjYxRGE0d0ZSbVlkSmNZNlVhXzhkNDVUdmMwQ0pJTURkS0MwbzFSemhlV0tmVEFNZUJXa3JqdE9adUY4U0FzeUNlRDU0Unhwa2tQZWxGNkRSazRRMnk1MXg0Zlc0clJ4dnFKYzJZSVlQbnNvcUp6Wm9XdzNNOEZEOA?oc=5"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PcFdPSUh6dUo2TlBYVkt5MDItTVVzZkJJU0FEbmNhVVdaSEZlaEtsNTVxbVExOWpFWFk3b09mN1RRZkd6S19CbERjZVRoUDFNcHJ5VWxIMU9PdXM?oc=5"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "HDFC Bank Share Price - Live NSE: HDFCBANK Stock Price & Chart - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1haXVDV2V3Wm5yQXBKZFJjZjkyQ0syd3BZWnRJZmo5UEdhckVTeTViZWtfVnkyRF9LVGRwSXZwMEo4Q1lUSDZfUzFlQmM1bEJhaFZEMXhSRHQ3S0h0THNBdXBB?oc=5"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "Stock Of The Day Buy HDFC Bank Futures on decline: SL 800 Tgt 828, 835, 842 -New MD Anup Bagchi is meeting with Investors in Singapore is very encouraging #StockOfTheDay #HDFCBank #StockMarketToday #AnilSinghvi - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORW9RWGtBSHlDdGZtVUZhNnhZa2xCUWNIal90aGdYQ0lfQkhVM1RzZExQTFMyOTBKM1VMYU5xOXdGUVNmZWNlSFBSa2xqNnN1a25PR2xVX244Y1Q2YWU2M1h6VDdtR1VTSk96WkYzNVJELTU4SVp1dkZ0N25ONGYxQjdsQ3ljejdzZ1llcWE5V3A2QVpZYVF3dmdqTE1uY3ZXbTQ5aUVnMjJqWkN1UEFnT2doaTVLMnJJOW56U3BDMVlFNVphMzJnNXQyR0wwVTRzWjY2ZzNLc25kaHVPNk9EWg?oc=5"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "HDFC Bank Stock Price and Chart — NSE:HDFCBANK - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LNjh5NXhLYlJVSlJRdUZwTV9lcVFwMWdjNlpxaTd5TGRobS03Q0JCM2JsbXZQb0UzRl9lcFBXVWlRSUhPcmdpY0pCbW5WdE4wMnlCVlpHVWNrcVU4WVE?oc=5"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "HDFC Bank (NSEI:HDFCBANK) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QTzNSNHJVSnNxdlVudHBqRl9nQ0l3ZHNFdS1FaEtIZ3N2U2xWT3gzZHMxbi1aVmtzYS1ZUElmdXdfXzE2dE9OX3BVU1owQmhsUE5TLXZxWHF1MlNUYWk1bVF6dndxamE2Q3p4RDVBVF90NU9PZGRnSmc5eFgtQVE?oc=5"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "HDFC Bank Limited Stock (HDFCBANK) - Quote NSE India S.E. - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rRk1nb2lKUmVpNmxQRXNFcDBuYUNiRXg1Qmw3TnhKYUI3Rl9UcEZ3TmJCUGptTldpOXVIRzZHdV9VbDZQWHAtaGJodllWdzVGNDZCdU1CMTdpMEpOZFNPal9XRzRCZnE4YjRwYzdXT2ctYnFFaUJndzNJTQ?oc=5"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "HDFCBANK Share Price Today - HDFC Bank Ltd. Stock Price Live NSE/BSE - Univest",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2YVRsZVJNN0hIekJEVHZIVFQ0aHB1UWw5cjlLbGRUN25hMlEwNnAwU3RHYXV0YmM3Q3c5NWhjQTBpVnRBRWpjTXBoM2VmX2NYb2hlNEpKVkpnT3hVTk41SmRBY0REWUU3czVBdEFoUTdjMDVx?oc=5"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "HDFC Bank Share Price Today 1 Dec 2026: Live NSE/BSE Rates, Technical Analysis and Expert Forecasts - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX3oxbTM0SkhlejRiaDdmNmlIa2U1amFYdm1kTy0wVk1UWGt4WmxQY2VrX2ZGT19KY2Y4YU1xaF9fUlZ4SXVvVDl4UmxkbmVESlhzbzFUbmFtbDI5S1NydW11cW51amtNdi00amJfR254RDlhUUZKanp6a1pwaHQwYWZPR1YtQWxzbUFjcnVWU3Fab1Fr?oc=5"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "company": "ICICI Bank",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "ICICI Bank (NSEI:ICICIBANK) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeHNnTVJKMndzb19YZUFPNlRKNTNUblBKUjEwUnhtQkJwRVZ3TE5Jd3Jwc3Mxd2Y5UURxNjd5R1pSdzR5Tzh1b0QwR0dNTUpUWk01ZHAxRXlLbHUxdjFfQnlTbjQyT2VGa2dmTjNKZkxOUlI3dXR6VVBWNTFhYW11WGJR?oc=5"
+    }
+  ],
+  "intraday_watchlist": [
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services",
+      "score": 54,
+      "impact": "Potential positive",
+      "headline": "TCS shares rise as AI revenue offsets sluggish growth, lifts Indian IT stocks - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2RTZlNtdFVzVjZwQ2xTTVg0LXpxNmpRNnc5M0pnY1NxaUVGY1h5dUFveWoxNHFiTHhYT0NuTkJjWC1Hdm5qbG9iaFBuWW9QbGtVTk1Hc3N5TmphZVE2bjREajNnVUJLRFpIOXQ4WUNOVVJaeEJab291ODVjOTBzZU9ZUjBXeENKdzB0TmxOajhoTzBZ?oc=5",
+      "catalyst": "TCS shares rise as AI revenue offsets sluggish growth, lifts Indian IT stocks - Yahoo Finance",
+      "entry_trigger": "Only after 15-min high breakout + VWAP hold + volume confirmation",
+      "risk_rule": "Below opening-range low; skip if risk is not acceptable",
+      "target_plan": "Manage at minimum 1.5R; trail only if momentum persists",
+      "confidence": "News + prior-session filter only; live confirmation pending"
+    }
+  ],
   "momentum": {
     "5": [],
     "10": [],
     "15": []
   },
-  "top_two_day_gainers": [],
-  "global_impact": [],
+  "top_two_day_gainers": [
+    {
+      "symbol": "ICICIBANK",
+      "company": "ICICI Bank",
+      "day1_pct": 5.75,
+      "day2_pct": -2.32,
+      "two_day_pct": 3.3,
+      "volume_ratio": 1.2,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "INFY",
+      "company": "Infosys",
+      "day1_pct": 2.88,
+      "day2_pct": -0.65,
+      "two_day_pct": 2.21,
+      "volume_ratio": 0.64,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "AXISBANK",
+      "company": "Axis Bank",
+      "day1_pct": 0.79,
+      "day2_pct": 1.39,
+      "two_day_pct": 2.2,
+      "volume_ratio": 0.71,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services",
+      "day1_pct": 1.08,
+      "day2_pct": 0.96,
+      "two_day_pct": 2.04,
+      "volume_ratio": 0.49,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "company": "Bharti Airtel",
+      "day1_pct": 3.79,
+      "day2_pct": -2.28,
+      "two_day_pct": 1.43,
+      "volume_ratio": 1.13,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
+      "day1_pct": 1.99,
+      "day2_pct": -0.71,
+      "two_day_pct": 1.26,
+      "volume_ratio": 0.72,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "ITC",
+      "company": "ITC",
+      "day1_pct": 1.92,
+      "day2_pct": -0.74,
+      "two_day_pct": 1.17,
+      "volume_ratio": 0.56,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "SBIN",
+      "company": "State Bank of India",
+      "day1_pct": 3.61,
+      "day2_pct": -2.47,
+      "two_day_pct": 1.05,
+      "volume_ratio": 1.02,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "LT",
+      "company": "Larsen & Toubro",
+      "day1_pct": 2.23,
+      "day2_pct": -1.61,
+      "two_day_pct": 0.58,
+      "volume_ratio": 1.8,
+      "note": "Price-only signal; check news and liquidity"
+    }
+  ],
+  "global_impact": [
+    {
+      "topic": "India's NSE posts 23% rise in quarterly profit in first results since listing - Reuters",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "NSE Q2 Results Date: First Earnings After IPO Listing On November 3 - Kotak Neo",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "NSE Q1 FY27 Results, SEBI Settlement & ₹2,000 Valuation - UnlistedZone",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "Gravita India (NSEI:GRAVITA) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "NSE Q4 FY26 Results: What Really Happened and What Lies Ahead - UnlistedZone",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "Q2 results this week: LIC, ITC, ONGC, Airtel, Nykaa, NSE, Lenskart, SBI and more to declare earnings - Upstox",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "BSE Limited (NSE:BSE) Just Released Its Second-Quarter Earnings: Here's What Analysts Think - Simply Wall St",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "Gabriel India Share Price - Live NSE/BSE Updates - ICICI Direct",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "NSE to release first earnings post IPO listing on this date; here's how stock is performing vs issue price - Upstox",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "The Cummins India Limited (NSE:CUMMINSIND) First-Quarter Results Are Out And Analysts Have Published New Forecasts - Simply Wall St",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "Analysts Have Made A Financial Statement On Dabur India Limited's (NSE:DABUR) Second-Quarter Report - Simply Wall St",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    }
+  ],
   "events": [],
-  "market_mood": "Awaiting first run",
-  "methodology": "Run market_data.py to generate the first dataset. Intraday watchlist field is populated only when mapped positive company news and positive recent daily price return coincide; live opening-range, VWAP and volume confirmation remain necessary.",
-  "intraday_watchlist": []
+  "market_mood": "Negative",
+  "methodology": "Starter build: Google News RSS headlines plus Yahoo Finance daily adjusted closes. Headline keyword classification is heuristic, not AI analysis. Intraday watchlist candidates require a mapped positive headline and positive latest completed daily return; they are NOT live trade signals. Confirm opening-range breakout, VWAP and volume during the session. Momentum requires >= threshold on each of the two latest completed trading sessions. Price coverage is limited to universe.csv. Verify figures with NSE/BSE. No prediction or investment recommendation."
 }
