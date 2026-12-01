@@ -88,6 +88,18 @@ def build():
             globals_.append({"topic":item["headline"],"summary":"Headline requires verification and context review.","indian_impact":"Assess sector exposure; impact is not automatically bullish or bearish."})
     pos=sorted(pos,key=lambda x:x["score"],reverse=True)[:10]
     neg=sorted(neg,key=lambda x:x["score"],reverse=True)[:10]
+    # Pre-market candidates only: positive company-specific headline plus available
+    # recent price confirmation. This is a research shortlist, not a trade signal.
+    intraday=[]
+    for rec in pos:
+        px=prices.get(rec["symbol"])
+        if px:
+            intraday.append({"symbol":rec["symbol"],"company":rec["company"],"score":rec["score"],
+                "catalyst":rec["headline"],"url":rec["url"],
+                "entry_trigger":"Only after live 15-minute high breakout, VWAP hold and volume confirmation",
+                "risk_rule":"Define stop below opening-range low; skip if risk/reward is poor",
+                "price_day1_pct":px["day1_pct"],"price_day2_pct":px["day2_pct"]})
+    intraday=sorted(intraday,key=lambda x:(x["score"],x.get("price_day2_pct",0)),reverse=True)[:5]
     momentum={str(t):[] for t in (5,10,15)}
     vals=list(prices.values())
     for t in (5,10,15):
