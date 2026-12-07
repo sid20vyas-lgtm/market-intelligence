@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-04 08:54:14 IST",
+  "updated_at": "2026-12-07 17:21:13 IST",
   "positive": [
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services",
+      "score": 63,
+      "impact": "Potential positive",
+      "headline": "Dividend, bonus, split, buyback, spin off in October: TCS, NMDC, PTC India, JSW Dulux among key corporate actions | List - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUU9idElubWxpMkNLUnhiazVZREozX09sdDUtcXpYR2ExcWVxN3I1UzI2enVTc3JaaVJFREh1RC04ZENHSklmLUoyWjZmRkpoZVp5S0lXS0FYMk1vQnYtbXlsdGtKaEJlMnVreC1NWDQteWU2UjJnUGxRT1hLOU1TamV3N3owSEtJbk1jV3BSbk9yX2NnU1RXcFkxVkJFdmNvSnU2aHlPRUQ5UXZIMXV4NW5sNDNxeFZjOElaR2EyekdBT1JYTjM1eXg3QkdNNmN1ejlUdm5zcmV6ZUNaZWZDSEJ1MFZVUDRKWUNodk84SUNsNEFmMEJlWl9lMmhVYUxKLWxaZklfVHZPWExv0gGSAkFVX3lxTE9hX0k5YXllMnhacDloWm9zY0tyRU1GY2t2cUhSVTZWNnBzVV9sNGNYanlMdjJWMng5VEZNd1N5akNuNWFKUzlneXh0RUo2ZHhsR3lpTURXeFh3ZnZHakI5cmJOTGxXcVd4ckJoR3RqWWZIUXJXV0dETkczb0NJbzlTYkZUb2NsQmRwTGRBOHdHQU8zanhyZjZHalRpWkU4cmdPUXRvU2MyUG9FTE42dDQ5N3FhRmFCTGZwdExDb0NMTFZoa2ZWbkhWZmJwM08wUlRFektNb1RSR0tEcG1pNmpzSXRqUmtnVWJNQnhBRjUtVlpsNEZOS3MxVFRGUEU2SlVVb2hDUnFYYTk4SU1JVG9XY3c?oc=5"
+    },
     {
       "symbol": "RELIANCE",
       "company": "Reliance Industries",
@@ -8,14 +16,6 @@
       "impact": "Potential positive",
       "headline": "Reliance Industries Share Price Dips After Rally Despite Record Q2 FY27 Profit Of ₹29,550 Crore - Kotak Neo",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0td29rOWdrNHNGdElNVnlwdEYwZmtfN3AxVFcyaEE2R09fWTIyek1Wdkk1ZWRRblVianktemtfYmZTT0l4N3FKbUpHMDJRSENRYm0weUlBQmlHeDg0UC16U1lMMDYtT3hqc1lYN25Id3ZkV1IwVG5TQUVsY2VsZw?oc=5"
-    },
-    {
-      "symbol": "TCS",
-      "company": "Tata Consultancy Services",
-      "score": 54,
-      "impact": "Potential positive",
-      "headline": "TCS shares jump over 5% after Q2 results; IT stocks rally, shrug off US visa curbs on AI, growth optimism - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNDJ5Z2tNeWNFUGhqUms5QXRneEZVQ1JTTEplaERlT3JseTBfXzY3WmxWMUFFQUxIV215SVRETDZNMkFWTmpNaGxCSXlpeU5CZEtlR09famhxamo2QU45MDJ4QnNpeHF1aGN5bG5uUzVGTFMzekpPZXF3Tng1T1lvLTd0RFViWnN5MzR2dTJRa3Z1X3FXMzdEazgzcnpmRGJaRWh3eDVkSmFuYjlQb3puTTdiRmZ3U3dSV2t0SDN6ajRMejhydzg0RDNjSjFIXzI3MEZrT09KdzRqVVZ4XzM1Znd2QUpuUTdJWEHSAe8BQVVfeXFMUGtJYTl0RkYtbzRadGZnYm96YUd0NEJZckxvWlR4bllkLUlKWDM2dWNyalExalJQSWowNXdvczE3SGJySzR5eHJ5QWI4QmY1Rm81MWp4OTJnTEJJZHB4VWYxUUc2aTVTdzc3eUVLZzFIV3JUNkxWcmJQUzlNZlFfUlBfVXdlZXhCNHdPMHdCV05WR3FlaVVDSzc4M04xcFJlQWkwN3JWZHdDMmlBSW9KT19zb1hDOXNmOWxkUzJ5TW1zS0FkTXcyMFd4TGM0ZDc4M2VoYWFBZFZfRG5NNWI1THJvek9UOEFsRUdBbU85aDA?oc=5"
     },
     {
       "symbol": "INFY",
@@ -28,44 +28,36 @@
   ],
   "negative": [
     {
-      "symbol": "RELIANCE",
-      "company": "Reliance Industries",
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
       "score": 55,
       "impact": "Potential negative",
-      "headline": "Indian billionaire Mukesh Ambani's family buys 426,000 Reliance shares as stock jumps 14% - Billionaires.Africa",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGZROEZfQ0NiaDlEUnZZNTdybEZGZHpuLTBHUzVySlo1Zmc5cGxZVE1yYkVlRnZZckd6bEowdUUtX1BLTFBnYVBOY2FPckdtNWgwUjYxRGE0d0ZSbVlkSmNZNlVhXzhkNDVUdmMwQ0pJTURkS0MwbzFSemhlV0tmVEFNZUJXa3JqdE9adUY4U0FzeUNlRDU0Unhwa2tQZWxGNkRSazRRMnk1MXg0Zlc0clJ4dnFKYzJZSVlQbnNvcUp6Wm9XdzNNOEZEOA?oc=5"
+      "headline": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PcFdPSUh6dUo2TlBYVkt5MDItTVVzZkJJU0FEbmNhVVdaSEZlaEtsNTVxbVExOWpFWFk3b09mN1RRZkd6S19CbERjZVRoUDFNcHJ5VWxIMU9PdXM?oc=5"
     },
     {
       "symbol": "HDFCBANK",
       "company": "HDFC Bank",
       "score": 55,
       "impact": "Potential negative",
-      "headline": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Australia",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80THE4Tnh0UmxseTFGd0VrenBtcFp6VVNNWHE3aEUtd0x0dDluMUstTUI2MUx5Q1hiek9HWGs2QXhRRUZ0bS1xM1FGZVNMY19jZmZyX09LSjZ6SmM?oc=5"
+      "headline": "HDFC Bank Share Price - Live NSE: HDFCBANK Stock Price & Chart - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1haXVDV2V3Wm5yQXBKZFJjZjkyQ0syd3BZWnRJZmo5UEdhckVTeTViZWtfVnkyRF9LVGRwSXZwMEo4Q1lUSDZfUzFlQmM1bEJhaFZEMXhSRHQ3S0h0THNBdXBB?oc=5"
     },
     {
       "symbol": "HDFCBANK",
       "company": "HDFC Bank",
       "score": 55,
       "impact": "Potential negative",
-      "headline": "Stock Of The Day \n\nBuy HDFC Bank Futures on decline:\n\nSL 800 Tgt 828, 835, 842\n-New MD Anup Bagchi is meeting with Investors in Singapore is very encouraging\n\n#StockOfTheDay #HDFCBank #StockMarketToday #AnilSinghvi - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORW9RWGtBSHlDdGZtVUZhNnhZa2xCUWNIal90aGdYQ0lfQkhVM1RzZExQTFMyOTBKM1VMYU5xOXdGUVNmZWNlSFBSa2xqNnN1a25PR2xVX244Y1Q2YWU2M1h6VDdtR1VTSk96WkYzNVJELTU4SVp1dkZ0N25ONGYxQjdsQ3ljejdzZ1llcWE5V3A2QVpZYVF3dmdqTE1uY3ZXbTQ5aUVnMjJqWkN1UEFnT2doaTVLMnJJOW56U3BDMVlFNVphMzJnNXQyR0wwVTRzWjY2ZzNLc25kaHVPNk9EWg?oc=5"
+      "headline": "HDFC Bank (NSEI:HDFCBANK) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QTzNSNHJVSnNxdlVudHBqRl9nQ0l3ZHNFdS1FaEtIZ3N2U2xWT3gzZHMxbi1aVmtzYS1ZUElmdXdfXzE2dE9OX3BVU1owQmhsUE5TLXZxWHF1MlNUYWk1bVF6dndxamE2Q3p4RDVBVF90NU9PZGRnSmc5eFgtQVE?oc=5"
     },
     {
       "symbol": "HDFCBANK",
       "company": "HDFC Bank",
       "score": 55,
       "impact": "Potential negative",
-      "headline": "HDFC Bank shares rise nearly 2% after Bagchi appointment, Q2 business update - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcFEtWEhESEF6eWZSN3lVRGF4bUZabjhUS0hiVWpSNGpxalFaeEFxa2hwQ090RmFTUDM4bkk2VVhWQXc1RnNrUnhPSG5GdllleUZaZ0NjZzZwLXFzQkFlOEQzNDZSR1NxNUFFRldvVFliOWtIVXhoZTNnaDNMQVhsbUh0dG5HdjN5SWp6VDlZS1NuV1k4RFBMX2xSemhmWTZsNEdzZlZYRVg2ZmtoaWR5eGYxaVNaV0tCTGI1ZVFoM3A0UGwxU3pCSXAyZw?oc=5"
-    },
-    {
-      "symbol": "HDFCBANK",
-      "company": "HDFC Bank",
-      "score": 55,
-      "impact": "Potential negative",
-      "headline": "Stocks to watch, August 31: FMCG stocks, HDFC Bank, RIL, Tata Chemicals, Ather Energy, Ola Electric, Sterlite Tech - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVC15SmZ4ZG83MzdfLXNmY2MxTVdQeU9CMVNZNkNLdjVFbTVDWE1DSHpFMVQxSnBwR2hMeGpkc2tvZW50T1hzbklSX1AyNThRaFVZSnBvQUUwYkRhVVFBOWxHOXNBbDBIeE10SmtZZUFTU3FfUlpSYkV4NGtFYXI5ZFZnMk05QUVQT3g2Wmw3SEQ4MXk2VVZfRGxCaU0tbkpxb3JOLWN2ZjZ1X2NhY0pZN1Bfb1NJSjZ5NmxnYTRYX3NnakhzLUhPS2pjVXpSWHFqM29KZzZoN0VvVkV6TDdmYnlBay15b09sQ0I1Vw?oc=5"
+      "headline": "HDFC Bank Ltd (HDFCBANK) Share Price Today, Live Chart and News - TechGraph",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zTTZEM0d6dExZRVlWUF8tV2VmOFk5aGpqdC1nX0YxRVFOMWZ4UFNpd3YtT3drTUJua2RVZUl5QXN2OFJUY3lRcWhRLW1saHEtUTh2NVRzdnBRcjF2ZFhNdmpR?oc=5"
     },
     {
       "symbol": "HDFCBANK",
@@ -88,8 +80,24 @@
       "company": "HDFC Bank",
       "score": 55,
       "impact": "Potential negative",
-      "headline": "Stocks to watch, June 19: IT stocks, RIL, Amber, Wipro, HDFC Bank, Brigade, Bharat Forge, Diamond Power - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd1BwMGlSemZ1eTNJRVdIdi14YkpDR2VZY0VZRlBJckVVUEtKaV90Si1QNmZyYnlMdDBMdVluSTJKVjY3MEM5Z1JLNjhhZDY5MXhzSEhQWmhPWmRNVU1rdFdvNnZYd2NlV05pbF9VTFA2QWIyRUoxTVcxS19rRVoxOG84UkdlX2dRTTNzT1RIV0ZfVGhQSzlocVZIZ0ZLVmZheXNjc0Q5Q2JQM2lRLUdCeDJhS21ESDZubGxjdU1lU056eFQ5enRlYm91ZTRiWXZqTTFYVTVkMlhFWVZhZ3QzQUx5ZkY0LUJK?oc=5"
+      "headline": "HDFC Bank, TCS, Asian Paints among 7 NIFTY50 stocks with negative return in last five years - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVHRsTXliaVpEQU80cTdkUElrbDJpcnhZVHFBVC00Nmd4djBUYkhOeWp1eF92ejZDa0tLc3RaT011QnJxMU1yMlZHOE4wWTBSa2FVQnIyMGs4OGpWWUx2NTBNSUFSSXh4YmprUG5oVVdlSnJKdU9lLVlPTVo1YTVwVllWZUxLSUF4dEM3WDhqdHhsV1AyOEU0WWdBYzI3VDR6bGhyQWZ1Tnp4TUpmQXZjUEIxaGJDN2lvYnd4REdES2RGTkFQcTRKdXI2dzlNTUlMTXZiUWdWc005dw?oc=5"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "HDFC Bank Analyst Review 2026: HDFCBANK at Rs 770 Buy or Hold? - Univest",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hRVhNcDlsTVRzcHNLOE5JcEUwMk8tZUhYQ3lSZFBJR2JBU3ZLN2pvRUVtMEpwX3hDMWM4Y3pfV29EelQ4Uld5WG5zOUhfcWdzQm5adEZjc0pSWFZZN1pVRE9tRDc?oc=5"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "company": "ICICI Bank",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EVVRSQlplSWZyOFo3czdOblYtX2JISDdXVDk0S3F6OVh4TnlTTEtHX3VmV0l3djlZb2JrZ0tMSXdmOWpBSWZPVzlSbGd6OGRRUllzeTJJZTNHTnNz?oc=5"
     },
     {
       "symbol": "ICICIBANK",
@@ -98,81 +106,182 @@
       "impact": "Potential negative",
       "headline": "ICICI Bank Share Price - Live NSE: ICICIBANK Stock Price & Chart - Upstox",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41ZWlLb1o0emplRlRyWWY3MnhuaG1TMzVobHB2ZVk4NGc5aTFkb3FrX2Q4ZjZaanV6V2oySlFPTlZZa05qUnNicW9pNktGdnlxU1BvalA3VjJVUlBqaUtSSmdaMA?oc=5"
-    },
-    {
-      "symbol": "ICICIBANK",
-      "company": "ICICI Bank",
-      "score": 55,
-      "impact": "Potential negative",
-      "headline": "ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95MGkwMmVZNUp0YUZEeXlmVkZaeGFZcFhfMHpBVHZydU5ZOXhiQ29OY3Rac0VRWF80ZDNwTDYyTXRzdDF1bDZqNFU3RUdET0Nmd29oSjZ0TExtOUF3?oc=5"
     }
   ],
-  "intraday_watchlist": [],
+  "intraday_watchlist": [
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services",
+      "score": 63,
+      "impact": "Potential positive",
+      "headline": "Dividend, bonus, split, buyback, spin off in October: TCS, NMDC, PTC India, JSW Dulux among key corporate actions | List - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUU9idElubWxpMkNLUnhiazVZREozX09sdDUtcXpYR2ExcWVxN3I1UzI2enVTc3JaaVJFREh1RC04ZENHSklmLUoyWjZmRkpoZVp5S0lXS0FYMk1vQnYtbXlsdGtKaEJlMnVreC1NWDQteWU2UjJnUGxRT1hLOU1TamV3N3owSEtJbk1jV3BSbk9yX2NnU1RXcFkxVkJFdmNvSnU2aHlPRUQ5UXZIMXV4NW5sNDNxeFZjOElaR2EyekdBT1JYTjM1eXg3QkdNNmN1ejlUdm5zcmV6ZUNaZWZDSEJ1MFZVUDRKWUNodk84SUNsNEFmMEJlWl9lMmhVYUxKLWxaZklfVHZPWExv0gGSAkFVX3lxTE9hX0k5YXllMnhacDloWm9zY0tyRU1GY2t2cUhSVTZWNnBzVV9sNGNYanlMdjJWMng5VEZNd1N5akNuNWFKUzlneXh0RUo2ZHhsR3lpTURXeFh3ZnZHakI5cmJOTGxXcVd4ckJoR3RqWWZIUXJXV0dETkczb0NJbzlTYkZUb2NsQmRwTGRBOHdHQU8zanhyZjZHalRpWkU4cmdPUXRvU2MyUG9FTE42dDQ5N3FhRmFCTGZwdExDb0NMTFZoa2ZWbkhWZmJwM08wUlRFektNb1RSR0tEcG1pNmpzSXRqUmtnVWJNQnhBRjUtVlpsNEZOS3MxVFRGUEU2SlVVb2hDUnFYYTk4SU1JVG9XY3c?oc=5",
+      "catalyst": "Dividend, bonus, split, buyback, spin off in October: TCS, NMDC, PTC India, JSW Dulux among key corporate actions | List - Livemint",
+      "entry_trigger": "Only after 15-min high breakout + VWAP hold + volume confirmation",
+      "risk_rule": "Below opening-range low; skip if risk is not acceptable",
+      "target_plan": "Manage at minimum 1.5R; trail only if momentum persists",
+      "confidence": "News + prior-session filter only; live confirmation pending"
+    },
+    {
+      "symbol": "INFY",
+      "company": "Infosys",
+      "score": 54,
+      "impact": "Potential positive",
+      "headline": "Accenture shares surge 20%; Infy, Wipro ADRs rise on strong AI-led growth - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa0VzUk5aZEZoRW5NMFAzRWRra2VFUUpVa2xFaHhZWHQtWTl4N3U3ZHNDcFBLeWlIaF9Kc21qeG02Q29DdWVWRFVqcGtXcE5lYW1UcjU0cTZ5THdKUU9pd212UHdUdnl1c3FkOEE0elFIckoyTjNNd3lpaVRhNE9XdzQ4QTBZVGYtWUlDRzdrZTF2UFhmQy1DZDVrOEl0MXcwZnZyWDhqaDlQcmpyeVg4YUNOUFRwUXppMjVrWTV2RnlYR2IzZ3JCa09RVURESDRhNHlfREJtcFpWd3F4anFvUTBwRTB4dklaRlFSM9IB8gFBVV95cUxQdW5adTVRcDBUVl9aQ052M3hWNXdRcThtN192enlBaDQzd2VQVzEzanoxSy1YQmhoR3k3a2o2eUw4M0V3WGlFdmFJUzF4VUZWRDdtZHZ5SWZnNENFVTg0dUNwd1FUaGY4UEtrajhNd3R0SlFWcE1ybnduQmZ0UmJueVdIZ1FVSkVoSE5MMjZtX25WREpNeGR4R25kQ2RoSVBpY1J2TDFYcGRoY2l2ZjgzTmlzWnZtbjJ2aHVmbkxPSGJKTF8zVmc2WVNBOXJadkl5SkxZbDJDakRRcjF3aGdBRHp6NDBZSGVxX3RNVzdBTkRwdw?oc=5",
+      "catalyst": "Accenture shares surge 20%; Infy, Wipro ADRs rise on strong AI-led growth - The Times of India",
+      "entry_trigger": "Only after 15-min high breakout + VWAP hold + volume confirmation",
+      "risk_rule": "Below opening-range low; skip if risk is not acceptable",
+      "target_plan": "Manage at minimum 1.5R; trail only if momentum persists",
+      "confidence": "News + prior-session filter only; live confirmation pending"
+    }
+  ],
   "momentum": {
     "5": [],
     "10": [],
     "15": []
   },
-  "top_two_day_gainers": [],
+  "top_two_day_gainers": [
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services",
+      "day1_pct": 1.84,
+      "day2_pct": 4.66,
+      "two_day_pct": 6.58,
+      "volume_ratio": 1.84,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "INFY",
+      "company": "Infosys",
+      "day1_pct": 1.69,
+      "day2_pct": 4.32,
+      "two_day_pct": 6.09,
+      "volume_ratio": 1.43,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "AXISBANK",
+      "company": "Axis Bank",
+      "day1_pct": 2.52,
+      "day2_pct": 0.76,
+      "two_day_pct": 3.3,
+      "volume_ratio": 0.52,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "ITC",
+      "company": "ITC",
+      "day1_pct": 1.05,
+      "day2_pct": 0.78,
+      "two_day_pct": 1.84,
+      "volume_ratio": 0.4,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "SBIN",
+      "company": "State Bank of India",
+      "day1_pct": 0.98,
+      "day2_pct": 0.26,
+      "two_day_pct": 1.24,
+      "volume_ratio": 0.65,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
+      "day1_pct": 0.01,
+      "day2_pct": 0.8,
+      "two_day_pct": 0.81,
+      "volume_ratio": 0.56,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "LT",
+      "company": "Larsen & Toubro",
+      "day1_pct": -0.47,
+      "day2_pct": 0.96,
+      "two_day_pct": 0.48,
+      "volume_ratio": 0.57,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "RELIANCE",
+      "company": "Reliance Industries",
+      "day1_pct": 0.44,
+      "day2_pct": -0.19,
+      "two_day_pct": 0.25,
+      "volume_ratio": 1.05,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "company": "Bharti Airtel",
+      "day1_pct": -0.24,
+      "day2_pct": 0.29,
+      "two_day_pct": 0.05,
+      "volume_ratio": 0.56,
+      "note": "Price-only signal; check news and liquidity"
+    }
+  ],
   "global_impact": [
     {
-      "topic": "FACTBOX India stocks roar back as foreign cash, earnings revive Nifty - Reuters",
+      "topic": "India's NSE posts 23% rise in quarterly profit in first results since listing - Reuters",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     },
     {
-      "topic": "Trent Share Price Surges Over 4% to Hit a Fresh 52-Week High; What Is Driving the Tata Group Stock? - Kotak Neo",
+      "topic": "NSE Q2 Results Date: First Earnings After IPO Listing On November 3 - Kotak Neo",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     },
     {
-      "topic": "Mallcom (India) Ltd. Share Price Today - Mallcom (India) Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+      "topic": "BSE (NSEI:BSE) Stock Forecast & Analyst Predictions - Simply Wall St",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     },
     {
-      "topic": "Qualcomm Stock Price Falls Nearly 5% Despite Nasdaq Rally as Chipmaker Expands Automotive AI Business - Kotak Neo",
+      "topic": "NSE Q1 FY27 Results, SEBI Settlement & ₹2,000 Valuation - UnlistedZone",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     },
     {
-      "topic": "Foodlink F&B Holdings (India) Ltd. Share Price Live Today - CNBC TV18",
+      "topic": "Stock Of The Day 📌\n\nSell BSE Futures:\nSL 3460 Tgt 3370, 3340, 3300\nNSE IPO price and size may impact BSE in short term \nFII Brokerage Bernstein initiated coverage with a target of 2820\n\n \nBuy MCX Futures:\nSL 3290 Tgt 3380, 3410, 3450\nBernstein prefers MCX with a target of 3830\n\n#StockOfTheDay #BSE #MCX #BSEFutures #MCXFutures #NSEIPO - Facebook",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     },
     {
-      "topic": "Shree Siddhivinayak Greentech Industries Ltd. Share Price Live Today - CNBC TV18",
+      "topic": "NSE Q4 FY26 Results: What Really Happened and What Lies Ahead - UnlistedZone",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     },
     {
-      "topic": "NSE, BSE To Stay Closed For Three Days From Friday, October 2 For Gandhi Jayanti - Kotak Neo",
+      "topic": "Quarterly Results - The Economic Times",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     },
     {
-      "topic": "What is the outlook for India’s stock market? - J.P. Morgan",
+      "topic": "Gravita India (NSEI:GRAVITA) Stock Forecast & Analyst Predictions - Simply Wall St",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     },
     {
-      "topic": "NSE Reports Strong Q4FY25 , Consolidated Net Profit rises by 47%, Declares 3500% Dividend - Groww",
+      "topic": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE India",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     },
     {
-      "topic": "Gabriel India Share Price - Live NSE/BSE Updates - ICICI Direct",
+      "topic": "PVR Inox Share Price - Live NSE/BSE Updates - ICICI Direct",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     },
     {
-      "topic": "List of Upcoming Quarterly Results in 2027 for NSE Nifty Index - Equitymaster",
+      "topic": "The Cummins India Limited (NSE:CUMMINSIND) First-Quarter Results Are Out And Analysts Have Published New Forecasts - Simply Wall St",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     },
     {
-      "topic": "India vs China: Two Stock Markets, Twelve Years, One Very Twisty Story | by Abhishek Sharma | Dec, 2026 - DataDrivenInvestor",
+      "topic": "BSE Limited (NSE:BSE) Just Released Its Second-Quarter Earnings: Here's What Analysts Think - Simply Wall St",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     }
