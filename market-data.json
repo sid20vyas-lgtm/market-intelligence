@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28 15:32:07 IST",
+  "updated_at": "2026-12-29 15:17:53 IST",
   "positive": [
+    {
+      "symbol": "ICICIBANK",
+      "company": "ICICI Bank",
+      "score": 63,
+      "impact": "Potential positive",
+      "headline": "ICICI Bank Q4 results: Net profit jumps over 8% YoY to ₹13,701 crore; NII rises 1.9%; ₹12/share dividend declared - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOWk5N2w3dV90WWtkZEIycTNWV2I3aVlVaWhUT2x0S0F6QXJxWGRhZXlTRjZSTkhxVmRVSHFZd2NLdjFKVFkzVU5WaE9qUjcwWWNURDc1dGJjcHJvUE96OHJ2c2RqLWpGU1VpSWRDTjBMZ29FWVU3S1k2TFVRZnpSU2ZkSndnMEdXb0xtdlZmdXp0UThuR2JUN1luTkxDXzVYRnBvcHdMVllBSk5OMEQ2TnZFSXpiQ01fNjZ3QW9jQXU0Q2JtT1ZFUl9UQjloYjZ6YWpMWnlaTkNmYWhaSzlNMHVDVWlFQzc3U3JWVVJDMHUyN2l5UWQ4VGxsemU?oc=5"
+    },
     {
       "symbol": "RELIANCE",
       "company": "Reliance Industries",
@@ -18,47 +26,31 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMnB2LVdBU3U0QjA4M20xdlRJd0VXTkdRVE1YUUd1TExuNm5GN1RSMkpHTkY5QXB3Zmdvd2dFdVdJSDlVMmpzUkpSaWliak9MUm1OcmtVZXRrT3owMWVmUXcyTzVyVmdBVTRJNUdwRVZrNFhqcm1STzVtMWJYV1ZuZHVQeHpFUnc?oc=5"
     },
     {
-      "symbol": "TCS",
-      "company": "Tata Consultancy Services",
-      "score": 54,
-      "impact": "Potential positive",
-      "headline": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPekhyRnVRN0Z0V0RxbDZMTnh0SVdSVEdqVEFXMHRqLWxHV2JtRTdOX2N3RGpIbDFmQ252UDZFcEZJdVQ3dl9nQzViSkJCME1NUUdqQW1NM3lwVXFWbFVkR21xWHY2TnliRVg5cmF1RHVNV3dVNktXWDVkakhnSHJabTQwVmE5Yl9YMENTdXE5UDdSOUVJUGhiLXMxRmVZZ1J4dXQ4NTl2VVRKX3lDSG9NNkZra3JXZGdkcnp4NDJkNUpzMEdwZ0liNERHaDY3QmF6Yzh6RFFTNHpmMGw4clFTODZ0OFlEVjROYmRFU1l3UzUwUGZXVmdObERQckZlMlRQdkFLa016OU14UdIBjwJBVV95cUxOZF85cEJzMVdmU29vc2c5SXBiazFRV3RkY1pMY0NaOEpPR3NoNGxFUmN5WGpzaXROMHN5aG1STlhsWTR5UXIzOWR5WkJBVm11WnZUWHBWZ0ZRdnFBNTV0aUdnREtHaTYyUmZWY3V0NGE1VkwtRExZVGZEWVNfanRvWUEyelRTQ0dwN1FlZVlFMlRRSmVfLXFTaDJVTnRtRXFxUUZFTlJxdExsTEJ6MzA2S0hQWVA3RFJMZDhGOFJEczRaZXg4MU5OdDMwdU5VcWxwT2UzSVhkQjRmWk5kaXNHWE1wVmxHWjBhY08tdVllN1ZKYUlXVUs2bU1ZdWJhb2hzTVZ1ODZrbW5WQVZ4a3BZ?oc=5"
-    },
-    {
-      "symbol": "TCS",
-      "company": "Tata Consultancy Services",
-      "score": 54,
-      "impact": "Potential positive",
-      "headline": "Indian IT sector poised for stronger growth in FY28, Nomura picks TCS, Infosys, Coforge after Accenture... - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNT0tNaF9tdWVVNGJwVWxhTEZVcW85Sk05bGhpVnhqSHNOZDNMd1ZWRE1tRVRJNzE3dmN0LU16ZUVOMEpyRlBIMlE5V2paRURNeE1sOEtReU0zSlg4SE50Y3J4dHo4ZDB0NXJ1ZlJPaVhmRnd1NWFkb1BxSWNKOXZWbG0wQ3VUcXVjRGlCRk5pazZzNnE4Tkh2US1oMWJkdk5WQ3RiM3d4TU5WU0VzSDhSNFRydE9RbGxQZ2lIZGtZMU1MXy1CQWR5Tk9iVjlQeDFUb3dlQ251R1pqVnRyb3d6dTFVRGI0VDlraVlYcDZDQ3NMbFpHSmgzN013aVVtWndOUkHSAYcCQVVfeXFMTk5sdmZZMDVyaU9jakkwaDJjRlFlRmNhZDUwYTd0UTg1NDRFcXRVNVBvdUhRTEhFQWdzVUh5NGx1OHA3T0dPbzhJQ0NMWHFFQ05XbjFybkVHNjFiNFV4b3BjUDhZTFItRVNRUmdUdnFPb3pOU29KWDNvSHpwWV8zR0NwNVhPaHdDSkY2Q21rckVDMXUwSzdIQlh0WEhrUWkwVUxNQXhTWk1kTHlhaHFlQzBDQ3NxLXFWd240ZTRkUEJodDNFRHJ2bVY4ZUtoYjNXVTlwR2hrVkhmTHk1YUtaZUZwN1JqSVZ3YkNlUXF4cHFySVlobFhvQ1ZRYUo5cTRJYV9Gb3ZYSXc?oc=5"
-    },
-    {
       "symbol": "INFY",
       "company": "Infosys",
       "score": 54,
       "impact": "Potential positive",
       "headline": "Accenture shares surge 20%; Infy, Wipro ADRs rise on strong AI-led growth - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa0VzUk5aZEZoRW5NMFAzRWRra2VFUUpVa2xFaHhZWHQtWTl4N3U3ZHNDcFBLeWlIaF9Kc21qeG02Q29DdWVWRFVqcGtXcE5lYW1UcjU0cTZ5THdKUU9pd212UHdUdnl1c3FkOEE0elFIckoyTjNNd3lpaVRhNE9XdzQ4QTBZVGYtWUlDRzdrZTF2UFhmQy1DZDVrOEl0MXcwZnZyWDhqaDlQcmpyeVg4YUNOUFRwUXppMjVrWTV2RnlYR2IzZ3JCa09RVURESDRhNHlfREJtcFpWd3F4anFvUTBwRTB4dklaRlFSM9IB8gFBVV95cUxQdW5adTVRcDBUVl9aQ052M3hWNXdRcThtN192enlBaDQzd2VQVzEzanoxSy1YQmhoR3k3a2o2eUw4M0V3WGlFdmFJUzF4VUZWRDdtZHZ5SWZnNENFVTg0dUNwd1FUaGY4UEtrajhNd3R0SlFWcE1ybnduQmZ0UmJueVdIZ1FVSkVoSE5MMjZtX25WREpNeGR4R25kQ2RoSVBpY1J2TDFYcGRoY2l2ZjgzTmlzWnZtbjJ2aHVmbkxPSGJKTF8zVmc2WVNBOXJadkl5SkxZbDJDakRRcjF3aGdBRHp6NDBZSGVxX3RNVzdBTkRwdw?oc=5"
+    },
+    {
+      "symbol": "ITC",
+      "company": "ITC",
+      "score": 54,
+      "impact": "Potential positive",
+      "headline": "TCS, Infosys, ITC and SBI Among Top Dividend-Paying Stocks in 2026 as Total Payouts Cross ₹5.5 Lakh Crore - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX0p0S0lMUG01ZVp0MzlKbDh3S1FENzE5cE40a3lWSGVVR2trWGJPTWhNVGxuRWJOVG00aGIwSlloNTNrM0dGbnNvcjVwcjRkZVBZMFpJWkozYXZBLXprcl9zUVFRblVET0g4andQQnc5QWpyUms3ZzBPRVZ1T0MwT1plcEJJYktBWHBFNWhiQW5KbHVQVmtMZWZxalhpTnp2STBUSDVCLTFZVVlMR010OTg3NDRjeGNTLWpPTTZwYTBJY1JqTER3bHFKN2RmMUhXbkNJSnk3TQ?oc=5"
+    },
+    {
+      "symbol": "SBIN",
+      "company": "State Bank of India",
+      "score": 54,
+      "impact": "Potential positive",
+      "headline": "SBI shares trade higher ahead of Q1 FY27 earnings; key focus on NII and loan growth - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVkVfWFI2SXZwNi1jUHhLQzQ0NzdnbzhKSi03T1pzNHlCbnVtejdLdl8tWWpuSmtWRUp3bVZTTnI4UThGODBXOGMzdWdxNlUzS1ZiMk55bmtLVWRyQjE5SlU2WGdZVVJsbDAxeGlDZHBpbjBmdHJMdGwwaEhSdFpvTzRpenNjbEwwZDNPZmFNamdQaGc2ajFFd0JzZDRwOEpobkZvWkFFNWVWWW1VMGJLcDQ0c19FSW5aeEE4VkZNZ0tYeEpKcVhNWEpnZHpUbTdRNnB2ekZOM0g?oc=5"
     }
   ],
   "negative": [
-    {
-      "symbol": "HDFCBANK",
-      "company": "HDFC Bank",
-      "score": 55,
-      "impact": "Potential negative",
-      "headline": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdkJlRjNJZE9HNjlMcXd2U25qbnUtMFhSRXRscVA3UW9nRElrZ0oxTWdEaENMS1J1YWNsU2xUTG9uMV9GZkhaeU0zcmtoV1B1RjA1bExTNE1sNDA?oc=5"
-    },
-    {
-      "symbol": "HDFCBANK",
-      "company": "HDFC Bank",
-      "score": 55,
-      "impact": "Potential negative",
-      "headline": "HDFC Bank Share Price - Live NSE: HDFCBANK Stock Price & Chart - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1haXVDV2V3Wm5yQXBKZFJjZjkyQ0syd3BZWnRJZmo5UEdhckVTeTViZWtfVnkyRF9LVGRwSXZwMEo4Q1lUSDZfUzFlQmM1bEJhaFZEMXhSRHQ3S0h0THNBdXBB?oc=5"
-    },
     {
       "symbol": "HDFCBANK",
       "company": "HDFC Bank",
@@ -96,24 +88,24 @@
       "company": "HDFC Bank",
       "score": 55,
       "impact": "Potential negative",
-      "headline": "HDFC Bank, IndusInd Bank: Banking, financial stocks tumble after IRDAI proposal; NIFTY Bank tanks over 1,130 points - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPY3JqR1NPTHhQdU9JQ1c4V0ZfMzhHenBVcUxjSEZxZTB3QW9DcUk2bmZsb0ZtNkxpMFQ0QzRmU3F5ellDQ1hxbHJRQlRiTHZGVnctcXhvYXBCZmN6dTFMYkFHN1BHb3h3UmFNaGdNVTN0Y0xkQ3gtV2haZlhLVnROajY0WHhsRVZwY25WVUt3TUZtODB4bmdSYTRCbzF5RDFOZmc5SkJadGlxRDZOTDNBdWdxYjNkM20tWG1ibk4tQkRzZVUtREw0c0poeV9hd3R6OUZIM2N2T0dsRzVOMEtlb2dxSnFiRHZlRF94d1dhZXJCV2RTR1FmU3VwUXhtU1dZ?oc=5"
+      "headline": "HDFC Bank Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00U2lnbnhJbmZuZDN2N0ZkX1BudHFfbU1fdElXUWRLaTMtYUxWa0dIMEROU0hldU9DTDVySEdWclVxdHhJX0lzVFlzSHZQWGlWS3dpMlpyXzB6SUtENWQwclJVUTFmeWdVVmtJ?oc=5"
     },
     {
       "symbol": "HDFCBANK",
       "company": "HDFC Bank",
       "score": 55,
       "impact": "Potential negative",
-      "headline": "HDFC Bank Ltd Share Price Today NSE/BSE Charts - Alice Blue",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00U2lnbnhJbmZuZDN2N0ZkX1BudHFfbU1fdElXUWRLaTMtYUxWa0dIMEROU0hldU9DTDVySEdWclVxdHhJX0lzVFlzSHZQWGlWS3dpMlpyXzB6SUtENWQwclJVUTFmeWdVVmtJ?oc=5"
+      "headline": "HDFC Bank Limited (HDFCBANK.BO) stock price, news, quote and history - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GSVR1ekN3QUROc0VST2hNakViUnlEVkluMGpNZXU3MDZ6WFI1UWZsY1FoTkVHSmNxbVZXbnZwR3hmR1VVRzFCZjNhaGI0QnVtWWNsQzNzNkRZVzg?oc=5"
     },
     {
-      "symbol": "ICICIBANK",
-      "company": "ICICI Bank",
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank",
       "score": 55,
       "impact": "Potential negative",
-      "headline": "ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EVVRSQlplSWZyOFo3czdOblYtX2JISDdXVDk0S3F6OVh4TnlTTEtHX3VmV0l3djlZb2JrZ0tMSXdmOWpBSWZPVzlSbGd6OGRRUllzeTJJZTNHTnNz?oc=5"
+      "headline": "HDFCBANK Limited Gains Over 3% but Profit Booking Caps Rally | Market News & Analysis - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX052cEZhNWtsUTROSFRyXzJXWnZ4aGtmUVRUTFgwdGRJMUNZUmRHQ3gwM1lCczNfSzA1QkRqOFhZT3V6SU5CQ1FPMzBKcUhNX3hDRS1jTWMtMThTc3Y3cUYwTWpQS1h5VXhNQWQ3TjhzMWRoMEgwVW9pWHZ6ZVdYdU9PZkROMXNBMndRTGJiTWlaS3hQTEs2T1lrN1NUUE50VGR1THJ3?oc=5"
     },
     {
       "symbol": "ICICIBANK",
@@ -122,43 +114,33 @@
       "impact": "Potential negative",
       "headline": "ICICI Bank Share Price - Live NSE: ICICIBANK Stock Price & Chart - Upstox",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41ZWlLb1o0emplRlRyWWY3MnhuaG1TMzVobHB2ZVk4NGc5aTFkb3FrX2Q4ZjZaanV6V2oySlFPTlZZa05qUnNicW9pNktGdnlxU1BvalA3VjJVUlBqaUtSSmdaMA?oc=5"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "company": "ICICI Bank",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95MGkwMmVZNUp0YUZEeXlmVkZaeGFZcFhfMHpBVHZydU5ZOXhiQ29OY3Rac0VRWF80ZDNwTDYyTXRzdDF1bDZqNFU3RUdET0Nmd29oSjZ0TExtOUF3?oc=5"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "company": "ICICI Bank",
+      "score": 55,
+      "impact": "Potential negative",
+      "headline": "ICICI Bank Ltd (ICICIBANK) Share Price Today, Live Chart and News - TechGraph",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43RUtDcmY5ZGhDMDBkeVBpRmZZcVExaWpyb3hLYTVvZzBYUzZTYWhaMGVYcElIMW1RRExSTTJTQ1ZZaG5kRHRZQklMX3U5NG9IV1ZaQmhDejYteFZIUkdRbWdQTQ?oc=5"
     }
   ],
   "intraday_watchlist": [
     {
-      "symbol": "INFY",
-      "company": "Infosys",
+      "symbol": "ITC",
+      "company": "ITC",
       "score": 54,
       "impact": "Potential positive",
-      "headline": "Accenture shares surge 20%; Infy, Wipro ADRs rise on strong AI-led growth - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa0VzUk5aZEZoRW5NMFAzRWRra2VFUUpVa2xFaHhZWHQtWTl4N3U3ZHNDcFBLeWlIaF9Kc21qeG02Q29DdWVWRFVqcGtXcE5lYW1UcjU0cTZ5THdKUU9pd212UHdUdnl1c3FkOEE0elFIckoyTjNNd3lpaVRhNE9XdzQ4QTBZVGYtWUlDRzdrZTF2UFhmQy1DZDVrOEl0MXcwZnZyWDhqaDlQcmpyeVg4YUNOUFRwUXppMjVrWTV2RnlYR2IzZ3JCa09RVURESDRhNHlfREJtcFpWd3F4anFvUTBwRTB4dklaRlFSM9IB8gFBVV95cUxQdW5adTVRcDBUVl9aQ052M3hWNXdRcThtN192enlBaDQzd2VQVzEzanoxSy1YQmhoR3k3a2o2eUw4M0V3WGlFdmFJUzF4VUZWRDdtZHZ5SWZnNENFVTg0dUNwd1FUaGY4UEtrajhNd3R0SlFWcE1ybnduQmZ0UmJueVdIZ1FVSkVoSE5MMjZtX25WREpNeGR4R25kQ2RoSVBpY1J2TDFYcGRoY2l2ZjgzTmlzWnZtbjJ2aHVmbkxPSGJKTF8zVmc2WVNBOXJadkl5SkxZbDJDakRRcjF3aGdBRHp6NDBZSGVxX3RNVzdBTkRwdw?oc=5",
-      "catalyst": "Accenture shares surge 20%; Infy, Wipro ADRs rise on strong AI-led growth - The Times of India",
-      "entry_trigger": "Only after 15-min high breakout + VWAP hold + volume confirmation",
-      "risk_rule": "Below opening-range low; skip if risk is not acceptable",
-      "target_plan": "Manage at minimum 1.5R; trail only if momentum persists",
-      "confidence": "News + prior-session filter only; live confirmation pending"
-    },
-    {
-      "symbol": "TCS",
-      "company": "Tata Consultancy Services",
-      "score": 54,
-      "impact": "Potential positive",
-      "headline": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPekhyRnVRN0Z0V0RxbDZMTnh0SVdSVEdqVEFXMHRqLWxHV2JtRTdOX2N3RGpIbDFmQ252UDZFcEZJdVQ3dl9nQzViSkJCME1NUUdqQW1NM3lwVXFWbFVkR21xWHY2TnliRVg5cmF1RHVNV3dVNktXWDVkakhnSHJabTQwVmE5Yl9YMENTdXE5UDdSOUVJUGhiLXMxRmVZZ1J4dXQ4NTl2VVRKX3lDSG9NNkZra3JXZGdkcnp4NDJkNUpzMEdwZ0liNERHaDY3QmF6Yzh6RFFTNHpmMGw4clFTODZ0OFlEVjROYmRFU1l3UzUwUGZXVmdObERQckZlMlRQdkFLa016OU14UdIBjwJBVV95cUxOZF85cEJzMVdmU29vc2c5SXBiazFRV3RkY1pMY0NaOEpPR3NoNGxFUmN5WGpzaXROMHN5aG1STlhsWTR5UXIzOWR5WkJBVm11WnZUWHBWZ0ZRdnFBNTV0aUdnREtHaTYyUmZWY3V0NGE1VkwtRExZVGZEWVNfanRvWUEyelRTQ0dwN1FlZVlFMlRRSmVfLXFTaDJVTnRtRXFxUUZFTlJxdExsTEJ6MzA2S0hQWVA3RFJMZDhGOFJEczRaZXg4MU5OdDMwdU5VcWxwT2UzSVhkQjRmWk5kaXNHWE1wVmxHWjBhY08tdVllN1ZKYUlXVUs2bU1ZdWJhb2hzTVZ1ODZrbW5WQVZ4a3BZ?oc=5",
-      "catalyst": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India - Livemint",
-      "entry_trigger": "Only after 15-min high breakout + VWAP hold + volume confirmation",
-      "risk_rule": "Below opening-range low; skip if risk is not acceptable",
-      "target_plan": "Manage at minimum 1.5R; trail only if momentum persists",
-      "confidence": "News + prior-session filter only; live confirmation pending"
-    },
-    {
-      "symbol": "TCS",
-      "company": "Tata Consultancy Services",
-      "score": 54,
-      "impact": "Potential positive",
-      "headline": "Indian IT sector poised for stronger growth in FY28, Nomura picks TCS, Infosys, Coforge after Accenture... - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNT0tNaF9tdWVVNGJwVWxhTEZVcW85Sk05bGhpVnhqSHNOZDNMd1ZWRE1tRVRJNzE3dmN0LU16ZUVOMEpyRlBIMlE5V2paRURNeE1sOEtReU0zSlg4SE50Y3J4dHo4ZDB0NXJ1ZlJPaVhmRnd1NWFkb1BxSWNKOXZWbG0wQ3VUcXVjRGlCRk5pazZzNnE4Tkh2US1oMWJkdk5WQ3RiM3d4TU5WU0VzSDhSNFRydE9RbGxQZ2lIZGtZMU1MXy1CQWR5Tk9iVjlQeDFUb3dlQ251R1pqVnRyb3d6dTFVRGI0VDlraVlYcDZDQ3NMbFpHSmgzN013aVVtWndOUkHSAYcCQVVfeXFMTk5sdmZZMDVyaU9jakkwaDJjRlFlRmNhZDUwYTd0UTg1NDRFcXRVNVBvdUhRTEhFQWdzVUh5NGx1OHA3T0dPbzhJQ0NMWHFFQ05XbjFybkVHNjFiNFV4b3BjUDhZTFItRVNRUmdUdnFPb3pOU29KWDNvSHpwWV8zR0NwNVhPaHdDSkY2Q21rckVDMXUwSzdIQlh0WEhrUWkwVUxNQXhTWk1kTHlhaHFlQzBDQ3NxLXFWd240ZTRkUEJodDNFRHJ2bVY4ZUtoYjNXVTlwR2hrVkhmTHk1YUtaZUZwN1JqSVZ3YkNlUXF4cHFySVlobFhvQ1ZRYUo5cTRJYV9Gb3ZYSXc?oc=5",
-      "catalyst": "Indian IT sector poised for stronger growth in FY28, Nomura picks TCS, Infosys, Coforge after Accenture... - Moneycontrol.com",
+      "headline": "TCS, Infosys, ITC and SBI Among Top Dividend-Paying Stocks in 2026 as Total Payouts Cross ₹5.5 Lakh Crore - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX0p0S0lMUG01ZVp0MzlKbDh3S1FENzE5cE40a3lWSGVVR2trWGJPTWhNVGxuRWJOVG00aGIwSlloNTNrM0dGbnNvcjVwcjRkZVBZMFpJWkozYXZBLXprcl9zUVFRblVET0g4andQQnc5QWpyUms3ZzBPRVZ1T0MwT1plcEJJYktBWHBFNWhiQW5KbHVQVmtMZWZxalhpTnp2STBUSDVCLTFZVVlMR010OTg3NDRjeGNTLWpPTTZwYTBJY1JqTER3bHFKN2RmMUhXbkNJSnk3TQ?oc=5",
+      "catalyst": "TCS, Infosys, ITC and SBI Among Top Dividend-Paying Stocks in 2026 as Total Payouts Cross ₹5.5 Lakh Crore - Kotak Neo",
       "entry_trigger": "Only after 15-min high breakout + VWAP hold + volume confirmation",
       "risk_rule": "Below opening-range low; skip if risk is not acceptable",
       "target_plan": "Manage at minimum 1.5R; trail only if momentum persists",
@@ -174,30 +156,89 @@
     {
       "symbol": "ICICIBANK",
       "company": "ICICI Bank",
-      "day1_pct": -0.13,
-      "day2_pct": 1.2,
-      "two_day_pct": 1.07,
-      "volume_ratio": 0.6,
+      "day1_pct": 0.98,
+      "day2_pct": -0.38,
+      "two_day_pct": 0.6,
+      "volume_ratio": 1.1,
       "note": "Price-only signal; check news and liquidity"
     },
     {
-      "symbol": "SBIN",
-      "company": "State Bank of India",
-      "day1_pct": 0.02,
-      "day2_pct": 0.71,
-      "two_day_pct": 0.73,
-      "volume_ratio": 0.66,
+      "symbol": "ITC",
+      "company": "ITC",
+      "day1_pct": 0.24,
+      "day2_pct": 0.19,
+      "two_day_pct": 0.42,
+      "volume_ratio": 0.82,
+      "note": "Price-only signal; check news and liquidity"
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "company": "Bharti Airtel",
+      "day1_pct": 0.33,
+      "day2_pct": -0.2,
+      "two_day_pct": 0.13,
+      "volume_ratio": 0.62,
       "note": "Price-only signal; check news and liquidity"
     }
   ],
   "global_impact": [
     {
-      "topic": "Laxmi Organic Industries LXCHEM Credit Rating Downgrade - Kalkine India",
+      "topic": "India's NSE posts 23% rise in quarterly profit in first results since listing - Reuters",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     },
     {
-      "topic": "CARE, Crisil may face Sebi action in Amtek Auto case - Livemint",
+      "topic": "NSE Q2 Results Date: First Earnings After IPO Listing On November 3 - Kotak Neo",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "Q2 results this week: LIC, ITC, ONGC, Airtel, Nykaa, NSE, Lenskart, SBI and more to declare earnings - Upstox",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "Astral NSE:ASTRAL Trading Window Closed Q3 FY27 - Kalkine India",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "NSE Q1 FY27 Results, SEBI Settlement & ₹2,000 Valuation - UnlistedZone",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "Indian Bank Q2 Results Today: Board To Consider Fundraising Plan Along With Earnings - Kotak Neo",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "Bajel Projects (NSE:BAJEL) Trading Window Closure Starting January 1, 2027: Key Details Explained - Kalkine Media",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "Indian stocks could see November rebound; oil, AI trade pose risks - Reuters",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "BSE Limited (NSE:BSE) Just Released Its Second-Quarter Earnings: Here's What Analysts Think - Simply Wall St",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "Bajel Projects NSE:BAJEL Trading Window Closure Q3 FY27 - Kalkine India",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "NSE Q4 FY26 Results: What Really Happened and What Lies Ahead - UnlistedZone",
+      "summary": "Headline requires verification and context review.",
+      "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
+    },
+    {
+      "topic": "Motilal Oswal Q1FY27 Results: Treasury Gains Lift Profit, But Weak Core Performance Sends Stock Down Over 9% - India Infoline",
       "summary": "Headline requires verification and context review.",
       "indian_impact": "Assess sector exposure; impact is not automatically bullish or bearish."
     }
